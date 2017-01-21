@@ -18,7 +18,7 @@
 <img src="https://github.com/kojima/libgdx-hiero-bitmapfont/blob/master/screenshots/save_bitmap_font.png?raw=true" height="320px" /><br/>
 6. 保存先には、libGDXゲームプロジェクト内の**assets**フォルダを指定します:<br/>
 <img src="https://github.com/kojima/libgdx-hiero-bitmapfont/blob/master/screenshots/save_fnt_file_to_assets_folder.png?raw=true" height="320px" /><br/>
-7. assetsフォルダ内に、以下のようなビットマップファイルが作成されます (下の画像の場合は、"meiryo_ui.fnt"と、"meiryo_ui.png"):<br/>
+7. assetsフォルダ内に、以下のようなビットマップファイルが作成されます (下の画像の場合は、"meiryo_ui.fnt"と、"meiryo_ui.png"が作成されています):<br/>
 <img src="https://github.com/kojima/libgdx-hiero-bitmapfont/blob/master/screenshots/bitmap_font_files.png?raw=true" height="320px" /><br/>
 
 
